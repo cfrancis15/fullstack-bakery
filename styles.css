@@ -1,0 +1,104 @@
+
+
+
+* {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+
+body{
+    background-color: beige;
+}
+
+header{
+    background-color: beige;
+}
+
+.brand{
+    display: flex;
+    font-weight: bold;
+    justify-content: center;
+    font-size: xx-large;
+    padding-bottom:3vw;
+
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 1vw;
+}
+
+
+
+button{
+    border-radius: 10px;
+    font-size: x-large;
+    background-color: brown;
+    color: white;
+    width:15vw;
+}
+
+
+/* Making the aside and articles sit next to each other. Make parent container display:flex*/
+main{
+    display: flex;
+    gap: 3vw;
+    flex-grow: 1;
+    padding-top: 10vw;
+    padding-bottom: 10vw;
+}
+
+
+.aside{
+    display: flex;
+    justify-content: center;
+
+}
+
+
+ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    padding: 0;
+}
+
+li{
+    display: flex;
+    background-color: lightgray;
+    font-size: x-large;
+    color: white;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    background: brown;
+    border-radius: 10px;
+    padding: .2vw;
+    margin:.1vw;    
+}
+
+
+figure{
+    display: flex;
+    background-color: lightgray;
+    padding: 1vw;
+}
+
+
+
+
+
+footer{
+    background-color: black;
+    display: flex;
+    font-size: xx-large;
+    justify-content: center;
+    color: white;
+    padding: 1vw;
+}
+
+
+
